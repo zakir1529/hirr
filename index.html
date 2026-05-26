@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eid Mubarak HirZak!</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;700&family=Playfair+Display:ital,wght@0,600;1,600&family=Great+Vibes&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="particles-js"></div>
+
+    <div class="lanterns hidden" id="lanterns">
+        <div class="lantern lantern-1"></div>
+        <div class="lantern lantern-2"></div>
+        <div class="lantern lantern-3"></div>
+        <div class="lantern lantern-4"></div>
+        <div class="lantern lantern-5"></div>
+    </div>
+
+    <!-- ENTRY WITH PREMIUM WAX SEAL -->
+    <div class="screen is-active" id="screen-gift">
+        <div class="gift-container">
+            <div class="glow-effect"></div>
+            <div class="envelope" id="envelope-box">
+                <div class="env-flap"></div>
+                <div class="wax-seal" id="wax-seal">
+                    <div class="seal-inner">H&Z</div>
+                </div>
+                <div class="env-letter">Kholo isay! ❤️</div>
+                <div class="env-front"></div>
+            </div>
+            <h1 class="elegant-title">Meri Zindagi...</h1>
+            <p class="elegant-subtitle">Exclusive White-Glove Invitation ✨</p>
+        </div>
+    </div>
+
+    <!-- MAIN APP SCREEN -->
+    <div class="screen" id="screen-main">
+        <div class="swiper mySwiper">
+            <div class="swiper-wrapper">
+
+                <!-- SLIDE 1: Welcome & Typewriter -->
+                <div class="swiper-slide">
+                    <div class="glass-panel text-center">
+                        <h1 class="fancy-heading" style="font-size: 2.6rem;">Eid Mubarak Meri Jaan 🌙</h1>
+                        <div class="typewriter-container">
+                            <p id="typewriter-text"></p>
+                        </div>
+                        <div class="swipe-indicator">Agay Swipe Karien ➔</div>
+                    </div>
+                </div>
+
+                <!-- SLIDE 2: Journey Timeline -->
+                <div class="swiper-slide">
+                    <div class="glass-panel">
+                        <h2 class="fancy-subheading">Hamaray Haseen Lamhat ✨</h2>
+                        <div class="timeline">
+                            <div class="tl-item">
+                                <div class="tl-dot"></div>
+                                <p>jab tum na mujha sachy dil sa seeny sa lagaya tha...</p>
+                            </div>
+                            <div class="tl-item">
+                                <div class="tl-dot"></div>
+                                <p>tumhara mery liya posessive hona meri care krna...</p>
+                            </div>
+                            <div class="tl-item">
+                                <div class="tl-dot"></div>
+                                <p>aur har pal jab jab tumhraa ehsas huta hy mujha</p>
+                            </div>
+                        </div>
+                        <div class="swipe-indicator">Swipe Left ➔</div>
+                    </div>
+                </div>
+
+                <!-- SLIDE 3: Dedicated Quote from Image -->
+                <div class="swiper-slide">
+                    <div class="glass-panel text-center flex-column-center">
+                        <div style="font-size: 3rem; color: var(--gold); line-height: 1;">❝</div>
+                        <p
+                            style="font-family: 'Playfair Display', serif; font-size: 1.4rem; line-height: 1.6; color: #fff; margin: 15px 0;">
+                            You make everyday feel like Eid to me with your love & affection.<br><br>
+                            May this Eid bring us even closer & fill our hearts with <b
+                                style="color: #ff4b4b;">Love</b>.
+                        </p>
+                        <div
+                            style="font-size: 3rem; color: var(--gold); text-align: right; width: 100%; line-height: 1;">
+                            ❞</div>
+                        <p
+                            style="font-family: 'Great Vibes', cursive; color: #f3e5ab; font-size: 2.8rem; margin-top: 15px; text-shadow: 0 0 10px rgba(243, 229, 171, 0.4);">
+                            #HirZak
+                        </p>
+                        <div class="swipe-indicator mt-4">Swipe Left ➔</div>
+                    </div>
+                </div>
+
+                <!-- SLIDE 4: Compliment Generator -->
+                <div class="swiper-slide">
+                    <div class="glass-panel text-center flex-column-center">
+                        <h2 class="fancy-subheading" style="font-size:2.8rem; font-family:'Great Vibes', cursive;">Sach
+                            Bataun?</h2>
+                        <div id="compliment-box" class="compliment-box mt-3 mb-4">
+                            "mera bachaw tum meri sab say bari eid hu par es pyari si jan pay meri jaan qurban 🤭"
+                        </div>
+                        <button id="btn-compliment" class="premium-btn small-btn m-auto">Aur Tareef Suno! 🫣</button>
+                        <div class="swipe-indicator mt-4">Swipe Left ➔</div>
+                    </div>
+                </div>
+
+                <!-- SLIDE 5: Premium Photo Gallery -->
+                <div class="swiper-slide">
+                    <div class="glass-panel gallery-panel text-center">
+                        <h2 class="fancy-subheading" style="font-size:2.5rem; font-family:'Great Vibes',cursive;">Haseen
+                            Yaadien 💞</h2>
+                        <div class="photo-scroll-gallery">
+                            <div class="polaroid">
+                                <img src="c:\Users\zakir\.gemini\antigravity\scratch\eid-greeting\WhatsApp Image 2026-05-26 at 3.02.42 PM (3).jpeg"
+                                    alt="Close" id="img2">
+                                <div class="caption">say mashallah. 🤍</div>
+                            </div>
+
+                            <div class="polaroid">
+                                <img src="c:\Users\zakir\.gemini\antigravity\scratch\eid-greeting\WhatsApp Image 2026-05-26 at 3.03.16 PM.jpeg"
+                                    alt="Him" id="img4">
+                                <div class="caption">Sta Zakir 🖤</div>
+                            </div>
+                            <div class="polaroid">
+                                <img src="c:\Users\zakir\.gemini\antigravity\scratch\eid-greeting\WhatsApp Image 2026-05-26 at 3.02.42 PM.jpeg"
+                                    alt="Her" id="img5">
+                                <div class="caption">Meri Jaan Hirayyy 💖</div>
+                            </div>
+                        </div>
+                        <p class="small-text mt-3" style="color: var(--gold);">← Scroll karein →</p>
+                        <div class="swipe-indicator mt-3">Swipe Left ➔</div>
+                    </div>
+                </div>
+
+                <!-- SLIDE 6: FINGERPRINT LOVE SCANNER -->
+                <div class="swiper-slide">
+                    <div class="glass-panel text-center flex-column-center">
+                        <h2 class="fancy-subheading" style="font-size: 2.2rem; color: #ff4b4b;">Love Scanner 🔍</h2>
+                        <p class="small-text mb-4" style="color: #eee;">Dekhein tumhare dil mein mere liye kitna pyaar
+                            hai! <br><b>(Isay daba kar rakho)</b></p>
+
+                        <div id="scanner-btn" class="fingerprint-btn">
+                            <span class="finger-icon">👆</span>
+                            <div class="scan-line"></div>
+                        </div>
+
+                        <div id="scan-result" class="hidden mt-4">
+                            <h1
+                                style="font-family:'Montserrat',sans; color:#ff4b4b; font-size: 3.5rem; font-weight:800; text-shadow: 0 0 15px rgba(255, 75, 75, 0.4);">
+                                1000% 💥</h1>
+                            <p style="color:#f3e5ab; font-style:italic; font-size:1.1rem; line-height: 1.5;">System
+                                Error:<br>Pyaar limit se bohot zyada hai!!!</p>
+                        </div>
+
+                        <div class="swipe-indicator mt-4">Swipe Left ➔</div>
+                    </div>
+                </div>
+
+                <!-- SLIDE 7: Flip Cards / Reasons -->
+                <div class="swiper-slide">
+                    <div class="glass-panel text-center">
+                        <h2 class="fancy-subheading" style="font-size:2rem;">Tum Itni Khas Kyn Ho?</h2>
+                        <p class="small-text mb-3" style="color:#ddd;">(Neechay wajohaat par Tap karein!)</p>
+                        <div class="flip-grid">
+                            <div class="flip-card" onclick="this.classList.toggle('flipped')">
+                                <div class="flip-card-inner">
+                                    <div class="flip-card-front">waja #1 💖</div>
+                                    <div class="flip-card-back">meri zindagi mn tum sa barh kar kuch nahe..... 😂
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flip-card" onclick="this.classList.toggle('flipped')">
+                                <div class="flip-card-inner">
+                                    <div class="flip-card-front">waja #2 💖</div>
+                                    <div class="flip-card-back">mujha tum sy zyada pyaar na tum sa behtar koi smjh sakta
+                                        hy...
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flip-card" onclick="this.classList.toggle('flipped')">
+                                <div class="flip-card-inner">
+                                    <div class="flip-card-front">waja #3 💖</div>
+                                    <div class="flip-card-back">you are best thing that ever happend to me ✨</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swipe-indicator mt-3">Swipe Left ➔</div>
+                    </div>
+                </div>
+
+                <!-- SLIDE 8: White-Glove VIP Vault (PREMIUM TIER) -->
+                <div class="swiper-slide" id="vault-slide">
+                    <div class="glass-panel text-center flex-column-center" style="border-color: #10b981;">
+                        <h2 class="fancy-subheading" style="color: #6ee7b7;">VIP Vault 🔒</h2>
+                        <p class="small-text mb-3" style="line-height:20px;">Is aglay premium hissay ko unlock karne ke
+                            liye password dalo: <br><br><i>(Hint: jo naam pehle # main aye tha, mila kar
+                                likhen.....Hirzak)</i></p>
+
+                        <input type="text" id="vault-pass" placeholder="Enter Magic Word..."
+                            style="width: 80%; padding: 12px; margin-bottom: 20px; border-radius: 20px; border: 1px solid var(--gold); background: rgba(0,0,0,0.5); color: #fff; text-align: center; font-size: 1.2rem; outline:none; text-transform:lowercase;" />
+
+                        <button id="btn-vault" class="premium-btn small-btn"
+                            style="background: linear-gradient(45deg, #10b981, #059669);">Unlock Vault</button>
+
+                        <div id="vault-error" class="hidden mt-2"
+                            style="color:#ff4b4b; font-size:0.95rem; font-weight:bold;">Galat attempt! Wapis Try karo.
+                        </div>
+                        <div class="swipe-indicator mt-4" id="vault-indicator" style="opacity: 0;">Vault Opened! Swipe ➔
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SLIDE 9: Virtual Eidi -->
+                <div class="swiper-slide">
+                    <div class="glass-panel text-center">
+                        <h2 class="fancy-subheading" style="font-size:2.5rem;">Eidi Ka Intezar? 😂</h2>
+                        <p class="small-text mb-4" style="color:#ccc;">(Is green lifafay ko zoor se Tap kijiye)</p>
+                        <div class="eidi-envelope" onclick="this.classList.add('open')">
+                            <div class="eidi-front">Oho Tap kro! ✨</div>
+                            <div class="eidi-insider">
+                                <h1>💵 Infinite Pyar!</h1>
+                                <p>+ Zindagi bhar ki princess treatment aur unconditional mohabbat! ❤️ hahaha cash be
+                                    milyy giiii....</p>
+                            </div>
+                        </div>
+                        <div class="swipe-indicator mt-4">Swipe Left ➔</div>
+                    </div>
+                </div>
+
+                <!-- SLIDE 10: Secret Dua Scroll -->
+                <div class="swiper-slide">
+                    <div class="glass-panel magic-panel text-center">
+                        <h2 class="fancy-subheading mb-0" style="color: #d4af37;">Meri Dua 🤲</h2>
+                        <p class="small-text mt-1 mb-3">(Neeche is scroll par tap kardo)</p>
+                        <div class="scroll-wrapper" onclick="this.classList.toggle('open')">
+                            <div class="scroll-top"></div>
+                            <div class="scroll-paper">
+                                "Allah kare tumhari ankhon mein kabhi ansoo na aaye. Aur agar aayein bhi toh waja meri
+                                di hui khushiyan ho. Hamesah aese hi abad raho, Ameen!"
+                            </div>
+                            <div class="scroll-bottom"></div>
+                        </div>
+                        <div class="swipe-indicator mt-4">Akhri Page ➔</div>
+                    </div>
+                </div>
+
+                <!-- SLIDE 11: Runaway Finale -->
+                <div class="swiper-slide">
+                    <div class="glass-panel interaction-panel text-center">
+                        <div class="golden-border">
+                            <h1 class="urdu-title"
+                                style="font-size: 3rem; color: #f3e5ab; font-family:'Great Vibes', cursive;">Bas Aik
+                                Wada...</h1>
+                            <p class="urdu-body">Kya tum humesha meri aese hi muskurati rahogi, aese hi mera haath thame
+                                sath dogi? 🥺❤️</p>
+                            <div class="cute-buttons hidden" id="cute-options">
+                                <button id="btn-no" class="premium-btn no-btn">Bilkul Nahi 🙈</button>
+                                <button id="btn-yes" class="premium-btn yes-btn">Haan, Humesha! 💖</button>
+                            </div>
+                            <div id="final-message" class="hidden mt-4">
+                                <h1
+                                    style="font-family: 'Great Vibes', cursive; font-size: 4rem; color:#ff4b4b; text-shadow: 0 0 20px rgba(255, 75, 75, 0.6); margin-top:10px;">
+                                    I Love You! ❤️</h1>
+                                <p style="font-size: 1.25rem; color:#f3e5ab; font-style: italic; margin-top:10px;">Happy
+                                    Eid ul Adha!</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            <!-- Pagination -->
+            <div class="swiper-pagination"></div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
